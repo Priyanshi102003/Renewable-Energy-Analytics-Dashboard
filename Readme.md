@@ -112,9 +112,6 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 Renewable-Energy-Analytics-Dashboard/
 │
 ├── Renewable_Energy_Dashboard.pbix
-├── dataset/
-├── dashboard/
-├── screenshots/
 └── README.md
 ```
 
