@@ -6,7 +6,7 @@ Renewable Energy Analytics Dashboard is an interactive Power BI project develope
 
 The dashboard transforms raw renewable energy data into meaningful visual insights that help stakeholders track performance, monitor energy trends, identify inefficiencies, and support sustainable energy management decisions.
 
----
+
 
 ## Project Objectives
 
@@ -17,7 +17,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Improve sustainability through visual analytics
 * Build a centralized renewable energy reporting dashboard
 
----
+
 
 ## Features
 
@@ -30,7 +30,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Dynamic filtering and slicers
 * Centralized analytics and reporting
 
----
+
 
 ## Key Performance Indicators (KPIs)
 
@@ -41,7 +41,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Operational Performance Metrics
 * Renewable Energy Contribution
 
----
+
 
 ## Tools & Technologies Used
 
@@ -51,7 +51,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Data Cleaning and Transformation
 * Data Visualization Techniques
 
----
+
 
 ## Dashboard Workflow
 
@@ -83,7 +83,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Evaluated renewable energy efficiency
 * Identified performance trends and optimization opportunities
 
----
+
 
 ## Dashboard Visualizations
 
@@ -94,7 +94,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Efficiency Analysis Reports
 * Interactive Filters and Slicers
 
----
+
 
 ## Key Insights
 
@@ -104,7 +104,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Improved visibility into operational performance
 * Supported sustainable and data-driven energy planning
 
----
+
 
 ## Project Structure
 
@@ -115,7 +115,7 @@ Renewable-Energy-Analytics-Dashboard/
 └── README.md
 ```
 
----
+
 
 ## Business Impact
 
@@ -127,7 +127,7 @@ This dashboard helps organizations and stakeholders:
 * Support sustainability initiatives
 * Optimize energy management strategies
 
----
+
 
 ## Future Improvements
 
@@ -138,7 +138,7 @@ This dashboard helps organizations and stakeholders:
 * Advanced drill-through analytics
 * Automated reporting system
 
----
+
 
 ## Learning Outcomes
 
@@ -151,7 +151,7 @@ This project demonstrates practical understanding of:
 * KPI Reporting
 * Interactive Business Intelligence Solutions
 
----
+
 
 ## Author
 
@@ -163,7 +163,7 @@ Renewable Energy Analytics Dashboard is an interactive Power BI project develope
 
 The dashboard transforms raw renewable energy data into meaningful visual insights that help stakeholders track performance, monitor energy trends, identify inefficiencies, and support sustainable energy management decisions.
 
----
+
 
 ## Project Objectives
 
@@ -174,7 +174,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Improve sustainability through visual analytics
 * Build a centralized renewable energy reporting dashboard
 
----
+
 
 ## Features
 
@@ -187,7 +187,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Dynamic filtering and slicers
 * Centralized analytics and reporting
 
----
+
 
 ## Key Performance Indicators (KPIs)
 
@@ -198,7 +198,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Operational Performance Metrics
 * Renewable Energy Contribution
 
----
+
 
 ## Tools & Technologies Used
 
@@ -208,7 +208,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Data Cleaning and Transformation
 * Data Visualization Techniques
 
----
+
 
 ## Dashboard Workflow
 
@@ -240,7 +240,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Evaluated renewable energy efficiency
 * Identified performance trends and optimization opportunities
 
----
+
 
 ## Dashboard Visualizations
 
@@ -251,7 +251,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Efficiency Analysis Reports
 * Interactive Filters and Slicers
 
----
+
 
 ## Key Insights
 
@@ -261,7 +261,7 @@ The dashboard transforms raw renewable energy data into meaningful visual insigh
 * Improved visibility into operational performance
 * Supported sustainable and data-driven energy planning
 
----
+
 
 ## Project Structure
 
@@ -272,7 +272,7 @@ Renewable-Energy-Analytics-Dashboard/
 └── README.md
 ```
 
----
+
 
 ## Business Impact
 
@@ -284,7 +284,7 @@ This dashboard helps organizations and stakeholders:
 * Support sustainability initiatives
 * Optimize energy management strategies
 
----
+
 
 ## Future Improvements
 
@@ -295,7 +295,7 @@ This dashboard helps organizations and stakeholders:
 * Advanced drill-through analytics
 * Automated reporting system
 
----
+
 
 ## Learning Outcomes
 
@@ -308,7 +308,7 @@ This project demonstrates practical understanding of:
 * KPI Reporting
 * Interactive Business Intelligence Solutions
 
----
+
 
 ## Author
 
